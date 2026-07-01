@@ -1,0 +1,39 @@
+body {
+
+    background: linear-gradient(135deg, #15330e, #01420f, #017038);
+    color: white;
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+
+.Facts-btn {
+    background: #8a2be2;
+    color: white;
+    box-shadow: 0 0 15px #8a2be2;
+}
+
+.Facts-btn:hover {
+    background: #a855f7;
+    box-shadow: 0 0 25px #a855f7;
+    transform: scale(1.05);
+}
+
+.logo-1 {
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+}
+
+.nav-link {
+    color: white;
+    transition: 0.3s ease;
+    font-size: 20px;
+}
+
+.nav-link:hover {
+    color: #bf83f7;
+    transform: scale(1.05);
+    font-size: 20px;
+}
