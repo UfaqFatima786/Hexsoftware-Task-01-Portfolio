@@ -32,7 +32,6 @@ body {
     font-size: 20px;
 }
 
-
 .hero {
     height: 100vh;
     display: flex;
@@ -41,7 +40,6 @@ body {
     padding: 0 10%;
 }
 
-/* LEFT SIDE */
 .hero-text {
     max-width: 600px;
     animation: slideLeft 1.5s ease;
@@ -50,8 +48,8 @@ body {
 .hero-text h4 {
     font-weight: 600;
     margin-bottom: 10px;
-font-size: 30px;
-font-style: italic;
+    font-size: 30px;
+    font-style: italic;
 }
 
 .hero-text h1 {
@@ -66,6 +64,7 @@ font-style: italic;
     -webkit-text-fill-color: transparent;
     background-clip: text;
 }
+
 .hero-text h1:hover {
     cursor: pointer;
     font-size: 80px;
@@ -78,15 +77,16 @@ font-style: italic;
     -webkit-text-fill-color: transparent;
     background-clip: text;
 }
-.leftcol{
+
+.leftcol {
     display: flex;
-    align-items: center;      /* Vertical center */
+    align-items: center;
     justify-content: flex-start;
 }
+
 .typing {
     font-size: 22px;
     color: #d6affd;
-    /* margin: 15px 0; */
     height: 30px;
 }
 
@@ -109,6 +109,7 @@ font-style: italic;
     border-radius: 50%;
     box-shadow: 0 0 40px #9aecbc;
 }
+
 .hero-img img:hover {
     cursor: pointer;
     animation: slideRight 3s ease;
@@ -140,5 +141,66 @@ font-style: italic;
     to {
         opacity: 1;
         transform: translateX(0);
+    }
+}
+
+
+.about-section {
+    background: linear-gradient(135deg, #0c2924, #2b6352, #243e38);
+    color: white;
+    border-radius: 50px;
+}
+
+.about-heading {
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    background: linear-gradient(90deg, #7effd8, #016b5d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.about-text {
+    font-size: 25px;
+    line-height: 1.8;
+    color: #d1d5db;
+}
+
+.about-img img {
+    width: 300px;
+    border-radius: 50%;
+    box-shadow: 0 0 40px #a855f7;
+    transition: 0.5s ease;
+}
+
+.about-img img:hover {
+    transform: scale(1.05);
+}
+
+
+.about-section {
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 1s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
     }
 }
