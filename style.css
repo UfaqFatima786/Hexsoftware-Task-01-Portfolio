@@ -430,7 +430,7 @@ body {
 }
 
 .technology span {
-    background: #7c3aed;
+    background: #24967d;
     color: white;
     padding: 8px 16px;
     border-radius: 30px;
@@ -439,8 +439,8 @@ body {
 }
 
 .technology span:hover {
-    background: white;
-    color: #7c3aed;
+    background: rgb(0, 0, 0);
+    color: #4fbba4;
 }
 .project-btn{
     display:flex;
@@ -457,7 +457,7 @@ body {
     justify-content:center;
     gap:8px;
     text-decoration:none;
-    background:#182437;
+    background:#3e8f74;
     color:#fff;
     padding:14px 20px;
     border-radius:10px;
@@ -470,8 +470,8 @@ body {
 }
 
 .project-btn a:hover{
-    background:#7c3aed;
-    color:#fff;
+    background:#6dcaab;
+    color:#000000;
 }
 .project-card::before {
     content: "";
