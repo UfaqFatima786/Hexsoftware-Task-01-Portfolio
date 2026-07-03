@@ -371,7 +371,7 @@ body {
 
 }
 .project-card {
-    background: #111c2d;
+    background: #014d36;
     border-radius: 18px;
     overflow: hidden;
     border: 1px solid rgba(255, 255, 255, .08);
@@ -381,9 +381,10 @@ body {
 }
 
 .project-card:hover {
+    cursor: pointer;
     transform: translateY(-10px);
-    border-color: #8b5cf6;
-    box-shadow: 0 15px 35px rgba(139, 92, 246, .35);
+    border-color: #5cf6ae;
+    box-shadow: 0 15px 35px rgb(92, 246, 213);
 }
 
 .project-image {
@@ -399,6 +400,7 @@ body {
 }
 
 .project-card:hover img {
+    cursor: pointer;
     transform: scale(1.1);
 }
 
@@ -440,33 +442,37 @@ body {
     background: white;
     color: #7c3aed;
 }
-
-.project-btn {
-    display: flex;
-    gap: 15px;
+.project-btn{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+    position:relative;
+    z-index:100;
 }
 
-.project-btn a {
-    flex: 1;
-    text-align: center;
-    text-decoration: none;
-    background: #182437;
-    color: white;
-    padding: 14px;
-    border-radius: 10px;
-    transition: .4s;
-    font-weight: 500;
+.project-btn a{
+    flex:1;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    text-decoration:none;
+    background:#182437;
+    color:#fff;
+    padding:14px 20px;
+    border-radius:10px;
+    font-weight:500;
+    transition:.3s ease;
+    cursor:pointer;
+    position:relative;
+    z-index:101;
+    pointer-events:auto;
 }
 
-.project-btn a i {
-    margin-right: 8px;
+.project-btn a:hover{
+    background:#7c3aed;
+    color:#fff;
 }
-
-.project-btn a:hover {
-    background: #7c3aed;
-    color: white;
-}
-
 .project-card::before {
     content: "";
     position: absolute;
@@ -485,10 +491,6 @@ body {
     mask-composite: exclude;
     opacity: 0;
     transition: .5s;
-}
-
-.project-card:hover::before {
-    opacity: 1;
 }
 
 @media(max-width:992px) {
