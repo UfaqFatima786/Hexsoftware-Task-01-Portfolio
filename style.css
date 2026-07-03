@@ -167,14 +167,17 @@ body {
 }
 
 .about-img img {
-    width: 300px;
+    width: 340px;
     border-radius: 50%;
-    box-shadow: 0 0 40px #a855f7;
+    box-shadow: 0 0 40px #55f7ab;
     transition: 0.5s ease;
 }
 
 .about-img img:hover {
     transform: scale(1.05);
+    width: 350px;
+    box-shadow: 0 0 40px #a1f5ce;
+    cursor: pointer;
 }
 
 
