@@ -215,8 +215,7 @@ body {
     color: #cef7e3;
     letter-spacing: 2px;
     font-weight: 600;
-    font-size: 48px;
-    font-style: italic;
+    font-size: 50px;
 }
 
 .skills h2 {
@@ -326,14 +325,14 @@ body {
 
 .heading span {
     color: #5cf6ae;
-    font-size: 18px;
+    font-size: 50px;
     font-weight: 600;
     letter-spacing: 2px;
 }
 
 .heading h2 {
     color: #fff;
-    font-size: 52px;
+    font-size: 40px;
     font-weight: 700;
     margin: 15px 0;
 }
@@ -523,20 +522,15 @@ body {
     height: 85px;
     margin: 0 auto 25px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #5cf6c3, #28d995);
+    background: linear-gradient(135deg, #126449, #01995f);
     display: flex;
     justify-content: center;
     align-items: center;
-    transition: .4s;
 }
 
 .service-icon i {
     font-size: 36px;
     color: #fff;
-}
-
-.service-card:hover .service-icon {
-    transform: rotate(10deg) scale(1.1);
 }
 
 .service-card h3 {
@@ -559,7 +553,7 @@ body {
     left: 0;
     width: 100%;
     height: 4px;
-    background: linear-gradient(to right, #8b5cf6, #3b82f6);
+    background: linear-gradient(to right, #5cf6bb, #3bf68f);
     transform: scaleX(0);
     transition: .4s;
 }
@@ -721,7 +715,7 @@ body {
     width: 60px;
     height: 60px;
     border-radius: 50%;
-    background: #5cf6c8;
+    background: #028d63;
     color: #fff;
     display: flex;
     justify-content: center;
@@ -735,7 +729,7 @@ body {
 }
 
 .info-box p {
-    color: #b8c1ce;
+    color: #ffffff;
     margin: 0;
 }
 
@@ -761,7 +755,7 @@ body {
 
 .contact-form input::placeholder,
 .contact-form textarea::placeholder {
-    color: #9ca3af;
+    color: #eff5f3;
 }
 
 .contact-form textarea {
@@ -837,6 +831,7 @@ body {
 .social-icons a{
     text-decoration: none;
     color: #ffffff;
+    font-size: 40px;
     transition: 0.3s;
 }
 
